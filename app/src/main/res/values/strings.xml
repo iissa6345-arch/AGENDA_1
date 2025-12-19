@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">AgendaEtudiant</string>
+    <string-array name="days_array">
+        <item>Lundi</item>
+        <item>Mardi</item>
+        <item>Mercredi</item>
+        <item>Jeudi</item>
+        <item>Vendredi</item>
+        <item>Samedi</item>
+    </string-array>
+
+    <string-array name="types_array">
+        <item>CM</item>
+        <item>TD</item>
+        <item>TP</item>
+        <item>Autre</item>
+    </string-array>
+</resources>
